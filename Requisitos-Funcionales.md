@@ -1,7 +1,5 @@
 ## ⚙️ **Requisitos Funcionales**
 
-En este apartado se presentan los **requisitos no funcionales** del proyecto, los cuales describen las características de **calidad, rendimiento, seguridad y usabilidad** que debe cumplir el sistema para garantizar su correcto funcionamiento y ofrecer una experiencia de usuario óptima.
-
 Para consultar el documento completo con la descripción detallada de cada requisito, **escanee el siguiente código QR** o **haga clic en el enlace** disponible a continuación.
 
 <div align="center">
