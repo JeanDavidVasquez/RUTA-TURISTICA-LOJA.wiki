@@ -35,4 +35,3 @@
 
 Desarrollar un **sistema móvil** para el registro, categorización y exploración de lugares turísticos, con la capacidad de generar **rutas personalizadas**, funcionar en **modo offline** y mantener una **comunicación escalable con una API** (basada en Django).
 
----
