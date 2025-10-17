@@ -1,8 +1,7 @@
-Product Backlog
+## 📝 **Product Backlog**
 
-## ⚙️ **Requisitos Funcionales**
-
-A continuación se detallan los **requisitos funcionales** del sistema, junto con su **nivel de importancia**, **estimación de tiempo**, y las **formas de verificación** correspondientes.
+A continuación se presenta el **Product Backlog** del proyecto, donde se detallan las **historias de usuario** o **funcionalidades principales** a desarrollar.  
+Cada elemento incluye su nivel de **importancia**, **estimación de esfuerzo**, y la forma en que puede ser **verificado** durante las pruebas.
 
 | ID | Nombre | Importancia (0 - 150) | Estimación (horas) | Cómo Probarlo | Nota Específica |
 |:--:|:--------|:---------------------:|:------------------:|:--------------|:----------------|
