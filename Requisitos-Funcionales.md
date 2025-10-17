@@ -1,5 +1,7 @@
 ## ⚙️ **Requisitos Funcionales**
 
+En este apartado se presentan los **requisitos funcionales** del proyecto, los cuales describen las **acciones, procesos y comportamientos** que debe realizar el sistema para cumplir con los objetivos planteados y satisfacer las necesidades de los usuarios.
+
 Para consultar el documento completo con la descripción detallada de cada requisito, **escanee el siguiente código QR** o **haga clic en el enlace** disponible a continuación.
 
 <div align="center">
