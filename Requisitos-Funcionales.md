@@ -6,7 +6,7 @@ Para consultar el documento completo con la descripción detallada de cada requi
 
 <div align="center">
 
-📄 **Documento de Requisitos No Funcionales**
+ **Documento de Requisitos No Funcionales**
 
 <img width="300" height="300" alt="Código QR del documento" src="https://github.com/user-attachments/assets/77c61b06-eab0-4544-a0b1-548e84087923" />
 
