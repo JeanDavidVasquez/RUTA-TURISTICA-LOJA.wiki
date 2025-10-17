@@ -8,7 +8,7 @@ Para acceder al documento completo con la descripción detallada de cada requisi
 
 **Documento de Requisitos No Funcionales**  
 
-<img width="250" height="250" alt="Código QR del documento" src="https://github.com/user-attachments/assets/f644bf43-93e0-4809-b57a-84da121b10f3" />
+<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/77c61b06-eab0-4544-a0b1-548e84087923" />
 
 🔗 [**Abrir documento PDF**](https://qr.scanned.page/uploads/pdf/EWe2I9_709d90b0612be0dd.pdf)
 
