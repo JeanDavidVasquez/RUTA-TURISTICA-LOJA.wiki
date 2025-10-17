@@ -10,7 +10,8 @@ De esta manera, se puede realizar un seguimiento eficiente del progreso del equi
 
 ### 📅 **Vista del cronograma**
 
-![Cronograma de Sprints](ruta/a/tu/imagen.png)
+![Cronograma de Sprints](https://github.com/user-attachments/assets/c56d6639-36a0-43e4-8c32-61e7148baeef)
+
 
 > 💡 *En la imagen se observan los distintos Sprints con sus fechas de inicio y fin, las tareas planificadas por cada iteración, así como la secuencia de actividades que guían el avance del proyecto.*
 
