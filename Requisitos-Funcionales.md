@@ -7,7 +7,6 @@ Para acceder al documento completo con la descripción detallada de cada requisi
 <div align="center">
 
 📄 **Documento de Requisitos No Funcionales**  
-_(Escanee el código QR para visualizar el archivo ODF)_
 
 <img width="250" height="250" alt="Código QR del documento" src="https://github.com/user-attachments/assets/f644bf43-93e0-4809-b57a-84da121b10f3" />
 
